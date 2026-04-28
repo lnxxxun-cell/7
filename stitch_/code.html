@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-TW"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>霧峰茶壺貍 - Wufeng Family Dining</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&amp;family=Be+Vietnam+Pro:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface-variant": "#424843",
+                    "surface-bright": "#fff8f4",
+                    "surface": "#fff8f4",
+                    "surface-container": "#faebe0",
+                    "surface-container-low": "#fff1e6",
+                    "tertiary-fixed": "#e6e2d8",
+                    "primary-fixed-dim": "#b1cdb8",
+                    "surface-container-high": "#f4e6da",
+                    "on-error": "#ffffff",
+                    "secondary-fixed": "#ffdbcb",
+                    "background": "#fff8f4",
+                    "surface-dim": "#e5d8cc",
+                    "outline-variant": "#c2c8c1",
+                    "surface-tint": "#4a6453",
+                    "on-error-container": "#93000a",
+                    "on-primary-fixed-variant": "#334c3c",
+                    "error": "#ba1a1a",
+                    "surface-container-highest": "#eee0d4",
+                    "primary-fixed": "#ccead3",
+                    "on-tertiary": "#ffffff",
+                    "inverse-surface": "#372f27",
+                    "tertiary": "#2c2b25",
+                    "on-tertiary-fixed-variant": "#484740",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#7a482d",
+                    "primary-container": "#2d4636",
+                    "tertiary-fixed-dim": "#cac6bd",
+                    "secondary-container": "#ffba97",
+                    "on-primary-container": "#97b39f",
+                    "on-secondary-fixed-variant": "#6a3b21",
+                    "on-secondary-fixed": "#341100",
+                    "on-background": "#211a13",
+                    "outline": "#737973",
+                    "on-primary": "#ffffff",
+                    "inverse-on-surface": "#fdeee2",
+                    "on-secondary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "secondary": "#855236",
+                    "primary": "#173021",
+                    "on-tertiary-container": "#b0ada4",
+                    "inverse-primary": "#b1cdb8",
+                    "on-primary-fixed": "#072013",
+                    "on-surface": "#211a13",
+                    "secondary-fixed-dim": "#fbb795",
+                    "tertiary-container": "#42413a",
+                    "on-tertiary-fixed": "#1c1c16",
+                    "surface-variant": "#eee0d4"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "container-max": "1200px",
+                    "base": "8px",
+                    "margin": "32px"
+            },
+            "fontFamily": {
+                    "headline-xl": ["Noto Serif"],
+                    "headline-lg": ["Noto Serif"],
+                    "body-lg": ["Be Vietnam Pro"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "headline-md": ["Noto Serif"],
+                    "label-sm": ["Be Vietnam Pro"]
+            },
+            "fontSize": {
+                    "headline-xl": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .tanuki-seal {
+        opacity: 0.1;
+        pointer-events: none;
+      }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 border-b border-zinc-200/50 dark:border-zinc-800 bg-[#fdfcf8] dark:bg-zinc-900 shadow-sm backdrop-blur-sm ease-out duration-300">
+<div class="flex justify-between items-center px-8 md:px-16 h-20 w-full max-w-screen-2xl mx-auto">
+<div class="text-2xl font-serif font-bold text-[#2D4636] dark:text-emerald-50">霧峰茶壺貍</div>
+<div class="hidden md:flex space-x-8 items-center">
+<a class="text-[#2D4636] dark:text-emerald-400 border-b-2 border-[#2D4636] font-semibold pb-1 font-serif tracking-tight" href="#">首頁</a>
+<a class="text-zinc-500 hover:text-[#2D4636] dark:text-zinc-400 dark:hover:text-emerald-300 transition-colors font-serif tracking-tight" href="#">美味菜單</a>
+<a class="text-zinc-500 hover:text-[#2D4636] dark:text-zinc-400 dark:hover:text-emerald-300 transition-colors font-serif tracking-tight" href="#">交通資訊</a>
+<a class="text-zinc-500 hover:text-[#2D4636] dark:text-zinc-400 dark:hover:text-emerald-300 transition-colors font-serif tracking-tight" href="#">聯絡我們</a>
+</div>
+<button class="bg-[#2D4636] text-white px-6 py-2 rounded-sm font-label-sm hover:opacity-90 transition-opacity">
+            立即訂位
+        </button>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[870px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="warm interior of an elegant Japanese restaurant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAe2_FFR1AJ6WUAFIp400PH9iLm-wq1SHSVhkLWf96h6gcTKWbXa7VP8-Yc9twik1QhdKEVCrtxQ156bTA0hjtGkkvrrhd3JafJowq4OHQf368KqPOL4EjtPIfqH8AY5z-6GyUS1vGdaA6tFI2aMNZUE9kYonLkdF2UerHvxzf66fC31dZyCqKfhsS06zfBAh1GR8yhFf3C-st0pZfxgxNqmGS7zabL6hcselwk0gsFs3CX_vu69eygjDI2gZ_OfrTHpYDAItqvExRw"/>
+<div class="absolute inset-0 bg-primary/40 backdrop-blur-[2px]"></div>
+</div>
+<div class="relative z-10 max-w-screen-xl mx-auto px-8 md:px-16 text-surface-bright">
+<div class="max-w-2xl">
+<span class="font-label-sm uppercase tracking-widest mb-4 block">霧峰區在地推薦</span>
+<h1 class="font-headline-xl text-white mb-6">體驗家庭聚餐的溫馨時刻</h1>
+<p class="font-body-lg text-surface-container mb-10 opacity-90">當傳統日式職人精神遇上台灣在地風味。</p>
+<div class="flex gap-4">
+<button class="bg-secondary px-8 py-4 text-white font-label-sm hover:bg-secondary/90 transition-all">品牌故事</button>
+<button class="border border-white/50 px-8 py-4 text-white font-label-sm hover:bg-white/10 backdrop-blur-md transition-all">查看菜單</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Introduction Section -->
+<section class="py-24 px-8 md:px-16 max-w-screen-xl mx-auto">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div class="relative group">
+<div class="absolute -inset-4 border border-outline-variant/30 translate-x-4 translate-y-4 group-hover:translate-x-2 group-hover:translate-y-2 transition-transform"></div>
+<img class="relative z-10 w-full h-[500px] object-cover grayscale-[20%] hover:grayscale-0 transition-all duration-700" data-alt="professional chef carefully plating a fusion dish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgPKBkuoNTevHKrBcCYGbx7D2h2kCZhBj2MrYIRNVK0282a7gPqhIau0XLSwCPSptDTN_Gww4ZWCDIwibwYaD4unpmy5dG41spNoiuiT5YxmI46JyrT419m78mwFJ1MUeWdDlKfKc8cpxOU7zxXx7L4hDmLLwbn6146J1dX7_pO5f9_w1MZYScYQeTCk9MjqGbPdzCwDkVVaHK7GXdcKObrgI1rNhsJljdObgWUdMke_bvAjwbBnonBwRpKMUZO1efL8iOyKOBh8vc"/>
+</div>
+<div>
+<h2 class="font-headline-lg text-primary mb-8">連結文化的料理橋樑</h2>
+<div class="space-y-6 text-on-surface-variant font-body-md">
+<p>座落於霧峰中心，「霧峰茶壺貍」不僅是一家餐廳，更是家人共享美食與故事的避風港。</p>
+<p>我們專注於日台融合料理，結合嚴謹的日式烹飪技術與台灣在地的新鮮食材。</p>
+<p class="italic border-l-2 border-secondary pl-6 py-2">"我們相信，每一餐都應該有回家的感覺。"</p>
+</div>
+<div class="mt-10 flex gap-12">
+<div class="text-center">
+<span class="block font-headline-md text-secondary">12+</span>
+<span class="font-label-sm text-outline uppercase">精選茶飲</span>
+</div>
+<div class="text-center">
+<span class="block font-headline-md text-secondary">100%</span>
+<span class="font-label-sm text-outline uppercase">在地食材</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Highlight Section -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-screen-xl mx-auto px-8 md:px-16">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-primary">季節推薦</h2>
+<p class="font-body-md text-on-surface-variant mt-2">精選當季美味</p>
+</div>
+<div class="grid md:grid-cols-12 gap-6 h-[700px]">
+<div class="md:col-span-8 relative group overflow-hidden rounded-sm">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="diverse menu items" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADDwKIYC2Z4vQAwnklSpRWbIRBIKqwXnJMZHAKaWIecVJOquwM8Bq8eHeh_WUBlWR8FXEk5goxfo8M4C5sU9p-Rae2F4CxaIEi1SJmMyHIIWoyBgb0DVWE0AmrgmtDktRTXfI2piQzMXYaeT9ZvQLqcoqZ4Lp1OQTbheAuOo76XA_EJdIlvrLvZHeqqhpvV6BTdDoLAreb2H25GxvCyhwM_ZhkfGvsRsO9zRLab0L8dbLZEsg4vuXtkVQaZaF7ORiRJQzynNX1pn-O"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-12">
+<h3 class="font-headline-md text-white">家庭分享饗宴</h3>
+<p class="text-surface-bright/80 mt-2 font-body-md">我們主廚推薦的經典系列，專為多人分享而設計。</p>
+</div>
+</div>
+<div class="md:col-span-4 grid grid-rows-2 gap-6">
+<div class="bg-surface-container-high p-8 flex flex-col justify-center border border-outline-variant/20 relative">
+<div class="absolute top-4 right-4">
+<span class="material-symbols-outlined text-secondary">restaurant_menu</span>
+</div>
+<h4 class="font-headline-md text-primary mb-4">融合義大利麵</h4>
+<p class="font-body-md text-on-surface-variant">注入在地烏龍茶香與海鮮鮮味的義大利麵。</p>
+<a class="mt-6 text-secondary font-label-sm inline-flex items-center gap-2 hover:translate-x-2 transition-transform" href="#">
+                            查看所有義大利麵 <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="bg-primary text-surface-bright p-8 flex flex-col justify-center border border-primary-container relative">
+<div class="absolute top-4 right-4">
+<span class="material-symbols-outlined text-secondary-fixed-dim">local_bar</span>
+</div>
+<h4 class="font-headline-md mb-4">職人飲品</h4>
+<p class="font-body-md text-on-primary-container">採用霧峰精選茶葉調製的冷泡茶與手工特調。</p>
+<a class="mt-6 text-secondary-fixed-dim font-label-sm inline-flex items-center gap-2" href="#">
+                            查看飲品清單 <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Map & Contact Info -->
+<section class="py-24 px-8 md:px-16 max-w-screen-xl mx-auto">
+<div class="grid md:grid-cols-2 gap-12 items-stretch">
+<div class="space-y-8 flex flex-col justify-center">
+<div>
+<h2 class="font-headline-lg text-primary mb-2">造訪我們</h2>
+<p class="font-body-md text-on-surface-variant">我們位於充滿歷史氣息的霧峰區中心。</p>
+</div>
+<div class="space-y-6">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-secondary">location_on</span>
+<div>
+<p class="font-label-sm uppercase text-outline">地址</p>
+<p class="font-body-md">台中市霧峰區 (Wufeng District, Taichung City)</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-secondary">call</span>
+<div>
+<p class="font-label-sm uppercase text-outline">電話</p>
+<p class="font-body-md">(04) 1234-5678</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-secondary">schedule</span>
+<div>
+<p class="font-label-sm uppercase text-outline">營業時間</p>
+<p class="font-body-md">週一至週日 11:00 AM - 9:00 PM</p>
+</div>
+</div>
+</div>
+<div class="pt-8">
+<button class="w-full md:w-auto bg-primary text-white px-10 py-4 font-label-sm tracking-widest hover:bg-primary/90 transition-colors">
+                        規劃路線
+                    </button>
+</div>
+</div>
+<div class="h-[500px] bg-surface-container overflow-hidden rounded-sm border border-outline-variant/30">
+<img class="w-full h-full object-cover" data-alt="map of Wufeng District" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgMC8gahJ_0T0XUiwzBzBL9NjheQG0GKCYZiHoo6QO-NRMmzzZnB7RysETPkFQOJKZzR4F4KqXInsx_tXMOKefMFF-4qocJprmDGSZFOemsyb4NbTI6xHAxD3nlYhN2FVdQIyrdljV3mkX4xCijEZL7NP84irlLaGdSz2sDJqYP4RClfD2FRXvxrGfSmIz_XRTQx72FayTjpN8wsn_1ibMFLVhy5syJvzZbB9x16GgAckWeZPVwvKZ6IhEkbNpXdCiwlqesE_uMO-j"/>
+</div>
+</div>
+</section>
+<!-- Tanuki Divider -->
+<div class="flex justify-center py-12 opacity-20">
+<span class="material-symbols-outlined text-6xl text-primary">pets</span>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-zinc-200/60 bg-[#fdfcf8] dark:bg-zinc-950 pt-12 pb-8 mt-20 font-serif text-sm leading-relaxed">
+<div class="flex flex-col items-center space-y-6 px-4 text-center">
+<div class="text-lg font-serif italic text-[#2D4636]">霧峰茶壺貍</div>
+<div class="flex flex-wrap justify-center gap-8 md:gap-16">
+<span class="text-zinc-600 dark:text-zinc-400">台中市霧峰區</span>
+<span class="text-zinc-600 dark:text-zinc-400 hover:underline">(04) 1234-5678</span>
+<span class="text-zinc-600 dark:text-zinc-400">營業時間：11:00 AM - 9:00 PM</span>
+</div>
+<div class="flex gap-4 pt-4">
+<a class="w-10 h-10 rounded-full flex items-center justify-center border border-zinc-200 hover:bg-zinc-100 transition-colors" href="#">
+<span class="material-symbols-outlined text-zinc-600">public</span>
+</a>
+<a class="w-10 h-10 rounded-full flex items-center justify-center border border-zinc-200 hover:bg-zinc-100 transition-colors" href="#">
+<span class="material-symbols-outlined text-zinc-600">mail</span>
+</a>
+</div>
+<p class="pt-8 text-zinc-400 border-t border-zinc-100 w-full max-w-md">© 霧峰茶壺貍 - Wufeng Family Dining. 保留所有權利。</p>
+</div>
+</footer>
+</body></html>
